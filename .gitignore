@@ -1,0 +1,58 @@
+# =============================================================
+# .gitignore - AI-Powered API Automation Framework
+# Files listed here are never committed to Git.
+# =============================================================
+
+# ---------- Secrets ----------
+# Gemini API key - NEVER commit this
+ai/.env
+.env
+
+# ---------- Python ----------
+# Virtual environment (each person creates their own: py -3 -m venv ai\.venv)
+ai/.venv/
+.venv/
+venv/
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# ---------- Maven / Java build output ----------
+target/
+*.class
+
+# ---------- Test output and reports ----------
+# TestNG default output
+test-output/
+# Allure results, report and downloaded Allure command-line tool
+allure-results/
+allure-report/
+.allure/
+
+# ---------- Logs ----------
+logs/
+*.log
+
+# ---------- AI generated result (re-created on every run) ----------
+ai/io/output.json
+
+# ---------- Eclipse ----------
+.metadata/
+.settings/
+.classpath
+.project
+.sonarlint/
+bin/
+
+# ---------- IntelliJ IDEA ----------
+.idea/
+*.iml
+
+# ---------- VS Code ----------
+.vscode/
+
+# ---------- Operating system ----------
+.DS_Store
+Thumbs.db
+desktop.ini

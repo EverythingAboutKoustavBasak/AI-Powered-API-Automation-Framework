@@ -1,0 +1,19 @@
+{
+  "endpoint": "/posts",
+  "httpMethod": "POST",
+  "httpStatus": 201,
+  "requestPayload": {
+    "title": "AI Ready Framework",
+    "body": "Dynamic Payload Test",
+    "userId": 1
+  },
+  "responseBody": {
+    "id": 101,
+    "title": "AI Ready Framework",
+    "body": "Dynamic Payload Test",
+    "userId": 1
+  },
+  "responseHeaders": {
+    "Content-Type": "application/json; charset=utf-8"
+  }
+}

@@ -1,0 +1,19 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="API Automation Suite">
+
+    <test name="JsonPlaceHolder API Tests">
+
+        <classes>
+           <!--<class name="tests.CheckApiClientTest"/> --> 
+            <!--<class name="tests.CheckConfigLoadTest"/> -->
+            <class name="tests.GetPostsTest"/>
+            <class name="tests.CreatePostTest"/>
+            <class name="tests.UpdateDeletePostsTest"/>
+            
+        </classes>
+
+    </test>
+
+</suite>
